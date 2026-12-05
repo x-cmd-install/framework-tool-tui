@@ -45,12 +45,12 @@ Total: **3,204** lines of code across **26** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 5 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 0 | 0 | 5 | 0 | 0 | 0 |
-| 90d | 2026-09-05 | 1 | 5 | 5 | 0 | 0 | 5 |
-| last180d | 2026-06-07 | 3 | 26 | 5 | 1 | 1 | 26 |
-| 360d | 2025-12-09 | 14 | 66 | 6 | 6 | 5 | 67 |
-| last720d | 2024-12-14 | 29 | 105 | 6 | 22 | 9 | 115 |
+| 30d | 2026-11-05 | 0 | 0 | 5 | 0 | 0 | 0 |
+| last60d | 2026-10-06 | 0 | 0 | 5 | 0 | 0 | 0 |
+| 90d | 2026-09-06 | 1 | 5 | 5 | 0 | 0 | 5 |
+| last180d | 2026-06-08 | 3 | 26 | 5 | 1 | 1 | 26 |
+| 360d | 2025-12-10 | 14 | 66 | 6 | 6 | 5 | 67 |
+| last720d | 2024-12-15 | 29 | 105 | 6 | 22 | 9 | 115 |
 
 ## Release assets
 
@@ -59,6 +59,16 @@ Total: **3,204** lines of code across **26** files in the top 5 languages.
 | [framework-tool-tui-v0.8.6-x86_64-pc-windows-msvc.zip](https://github.com/grouzen/framework-tool-tui/releases/download/v0.8.6/framework-tool-tui-v0.8.6-x86_64-pc-windows-msvc.zip) | 634.3 KiB | `native/win/x64` |
 | [framework-tool-tui-v0.8.6-x86_64-unknown-freebsd.tar.gz](https://github.com/grouzen/framework-tool-tui/releases/download/v0.8.6/framework-tool-tui-v0.8.6-x86_64-unknown-freebsd.tar.gz) | 1.0 MiB | `native/linux/x64` |
 | [framework-tool-tui-v0.8.6-x86_64-unknown-linux-gnu.tar.gz](https://github.com/grouzen/framework-tool-tui/releases/download/v0.8.6/framework-tool-tui-v0.8.6-x86_64-unknown-linux-gnu.tar.gz) | 1.0 MiB | `native/linux/x64/glibc` |
+
+## Distribution status
+
+Reported by **24** distros on [repology.org](https://repology.org/project/framework-tool-tui). **11** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.8.6` | ✅ latest |
+| Nix unstable | `0.8.6` | ✅ latest |
+| Alpine edge | `0.7.6` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -69,4 +79,4 @@ Install metadata for framework-tool-tui lives in the [x-cmd/install](https://git
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:05:10Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T01:29:48Z._
