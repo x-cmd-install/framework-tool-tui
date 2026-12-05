@@ -259,6 +259,18 @@
     - augustin.trancart@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: framework-tool-tui
+  visiblename: framework-tool-tui
+  version: 0.8.6
+  origversion: null
+  status: newest
+  summary: TUI for controlling and monitoring Framework Computers hardware
+  maintainers:
+    - prasol258@gmail.com
+    - augustin.trancart@gmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: framework-tool-tui
   visiblename: framework-tool-tui
