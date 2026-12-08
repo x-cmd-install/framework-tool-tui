@@ -14,12 +14,12 @@ x install framework-tool-tui
 
 ## Code insight
 
-Total: **4,367** lines of code across **33** files in the top 5 languages.
+Total: **4,702** lines of code across **33** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 4,321 | 82 | 636 | 27 |
-| Toml | 46 | 0 | 6 | 2 |
+| Rust | 4,654 | 83 | 676 | 27 |
+| Toml | 48 | 0 | 7 | 2 |
 | Markdown | 0 | 334 | 115 | 4 |
 
 ## Source
@@ -29,8 +29,8 @@ Total: **4,367** lines of code across **33** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.8.6` (2026-09-27)
-- **Last commit**: 2026-12-05
+- **Latest**: `v0.9.0` (2026-12-06)
+- **Last commit**: 2026-12-07
 - **Assets in release**: 3
 
 ## Popularity
@@ -39,26 +39,26 @@ Total: **4,367** lines of code across **33** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 106 · **Open PRs**: 3 · **Closed issues**: 22 · **Open issues**: 9 · **Commits**: 116
+- **Releases**: 30 · **Merged PRs**: 112 · **Open PRs**: 0 · **Closed issues**: 23 · **Open issues**: 8 · **Commits**: 122
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 1 | 3 | 0 | 0 | 1 |
-| last60d | 2026-10-07 | 0 | 1 | 3 | 0 | 0 | 1 |
-| 90d | 2026-09-07 | 1 | 6 | 3 | 0 | 0 | 6 |
-| last180d | 2026-06-09 | 3 | 27 | 3 | 1 | 1 | 27 |
-| 360d | 2025-12-11 | 14 | 67 | 3 | 6 | 5 | 68 |
-| last720d | 2024-12-16 | 29 | 106 | 3 | 22 | 9 | 116 |
+| 30d | 2026-11-08 | 1 | 7 | 0 | 0 | 0 | 7 |
+| last60d | 2026-10-09 | 1 | 7 | 0 | 0 | 0 | 7 |
+| 90d | 2026-09-09 | 2 | 12 | 0 | 0 | 0 | 12 |
+| last180d | 2026-06-11 | 4 | 33 | 0 | 1 | 1 | 33 |
+| 360d | 2025-12-13 | 15 | 73 | 0 | 6 | 5 | 74 |
+| last720d | 2024-12-18 | 30 | 112 | 0 | 23 | 8 | 122 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [framework-tool-tui-v0.8.6-x86_64-pc-windows-msvc.zip](https://github.com/grouzen/framework-tool-tui/releases/download/v0.8.6/framework-tool-tui-v0.8.6-x86_64-pc-windows-msvc.zip) | 634.3 KiB | `native/win/x64` |
-| [framework-tool-tui-v0.8.6-x86_64-unknown-freebsd.tar.gz](https://github.com/grouzen/framework-tool-tui/releases/download/v0.8.6/framework-tool-tui-v0.8.6-x86_64-unknown-freebsd.tar.gz) | 1.0 MiB | `native/linux/x64` |
-| [framework-tool-tui-v0.8.6-x86_64-unknown-linux-gnu.tar.gz](https://github.com/grouzen/framework-tool-tui/releases/download/v0.8.6/framework-tool-tui-v0.8.6-x86_64-unknown-linux-gnu.tar.gz) | 1.0 MiB | `native/linux/x64/glibc` |
+| [framework-tool-tui-v0.9.0-x86_64-pc-windows-msvc.zip](https://github.com/grouzen/framework-tool-tui/releases/download/v0.9.0/framework-tool-tui-v0.9.0-x86_64-pc-windows-msvc.zip) | 672.2 KiB | `native/win/x64` |
+| [framework-tool-tui-v0.9.0-x86_64-unknown-freebsd.tar.gz](https://github.com/grouzen/framework-tool-tui/releases/download/v0.9.0/framework-tool-tui-v0.9.0-x86_64-unknown-freebsd.tar.gz) | 1.1 MiB | `native/linux/x64` |
+| [framework-tool-tui-v0.9.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/grouzen/framework-tool-tui/releases/download/v0.9.0/framework-tool-tui-v0.9.0-x86_64-unknown-linux-gnu.tar.gz) | 1.1 MiB | `native/linux/x64/glibc` |
 
 ## Improve this data
 
@@ -69,4 +69,4 @@ Install metadata for framework-tool-tui lives in the [x-cmd/install](https://git
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:29:13Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:48:28Z._
