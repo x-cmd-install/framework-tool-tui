@@ -28,8 +28,8 @@
   srcname: framework-tool-tui
   binname: framework-tool-tui
   visiblename: framework-tool-tui
-  version: 0.8.6
-  origversion: 0.8.6-1
+  version: 0.10.1
+  origversion: 0.10.1-1
   status: newest
   summary: TUI for controlling and monitoring Framework Computers hardware built in Rust
   maintainers:
@@ -43,7 +43,7 @@
   visiblename: sysutils/framework-tool-tui
   version: 0.8.6
   origversion: null
-  status: newest
+  status: outdated
   summary: TUI for Framework Computer System Utility
   maintainers:
     - lme@freebsd.org
@@ -82,12 +82,24 @@
     - ZLIB
   categories:
     - app-laptop
+- repo: nix_stable_25_11
+  srcname: framework-tool-tui
+  visiblename: framework-tool-tui
+  version: 0.5.8
+  origversion: null
+  status: outdated
+  summary: TUI for controlling and monitoring Framework Computers hardware
+  maintainers:
+    - prasol258@gmail.com
+    - augustin.trancart@gmail.com
+  licenses:
+    - MIT
 - repo: gentoo
   srcname: app-laptop/framework-tool-tui
   visiblename: app-laptop/framework-tool-tui
   version: 0.8.6
   origversion: null
-  status: newest
+  status: outdated
   summary: TUI for controlling and monitoring Framework Computers hardware built in Rust
   maintainers:
     - chutzpah@gentoo.org
@@ -138,7 +150,7 @@
 - repo: homebrew
   srcname: framework-tool-tui
   visiblename: framework-tool-tui
-  version: 0.8.6
+  version: 0.10.1
   origversion: null
   status: newest
   summary: TUI for controlling and monitoring Framework Computers hardware
@@ -174,7 +186,7 @@
   visiblename: app-laptop/framework-tool-tui
   version: 0.8.6
   origversion: null
-  status: newest
+  status: outdated
   summary: TUI for controlling and monitoring Framework Computers hardware built in Rust
   maintainers:
     - chutzpah@gentoo.org
@@ -235,18 +247,6 @@
     - ZLIB
   categories:
     - app-laptop
-- repo: nix_stable_25_11
-  srcname: framework-tool-tui
-  visiblename: framework-tool-tui
-  version: 0.5.8
-  origversion: null
-  status: outdated
-  summary: TUI for controlling and monitoring Framework Computers hardware
-  maintainers:
-    - prasol258@gmail.com
-    - augustin.trancart@gmail.com
-  licenses:
-    - MIT
 - repo: nix_stable_26_05
   srcname: framework-tool-tui
   visiblename: framework-tool-tui
@@ -264,7 +264,7 @@
   visiblename: framework-tool-tui
   version: 0.8.6
   origversion: null
-  status: newest
+  status: outdated
   summary: TUI for controlling and monitoring Framework Computers hardware
   maintainers:
     - prasol258@gmail.com
@@ -276,7 +276,7 @@
   visiblename: framework-tool-tui
   version: 0.8.6
   origversion: null
-  status: newest
+  status: outdated
   summary: TUI for controlling and monitoring Framework Computers hardware
   maintainers:
     - prasol258@gmail.com
@@ -289,7 +289,7 @@
   visiblename: framework-tool-tui
   version: 0.8.6
   origversion: 0.8.6-1.fcrawhide
-  status: newest
+  status: outdated
   summary: A TUI for controlling and monitoring Framework Computers hardware built in Rust
   maintainers:
     - owen@fyralabs.com
@@ -303,7 +303,7 @@
   visiblename: framework-tool-tui-debuginfo
   version: 0.8.6
   origversion: 0.8.6-1.fcrawhide
-  status: newest
+  status: outdated
   summary: Debug information for package framework-tool-tui
   maintainers:
     - owen@fyralabs.com
@@ -317,7 +317,7 @@
   visiblename: framework-tool-tui-debugsource
   version: 0.8.6
   origversion: 0.8.6-1.fcrawhide
-  status: newest
+  status: outdated
   summary: Debug sources for package framework-tool-tui
   maintainers:
     - owen@fyralabs.com
@@ -331,7 +331,7 @@
   visiblename: framework-tool-tui-doc
   version: 0.8.6
   origversion: 0.8.6-1.fcrawhide
-  status: newest
+  status: outdated
   summary: Documentations for framework-tool-tui
   maintainers:
     - owen@fyralabs.com
