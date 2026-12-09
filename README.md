@@ -14,11 +14,11 @@ x install framework-tool-tui
 
 ## Code insight
 
-Total: **4,702** lines of code across **33** files in the top 5 languages.
+Total: **5,054** lines of code across **33** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 4,654 | 83 | 676 | 27 |
+| Rust | 5,006 | 82 | 714 | 27 |
 | Toml | 48 | 0 | 7 | 2 |
 | Markdown | 0 | 334 | 115 | 4 |
 
@@ -29,36 +29,46 @@ Total: **4,702** lines of code across **33** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.9.0` (2026-12-06)
-- **Last commit**: 2026-12-07
+- **Latest**: `v0.10.1` (2026-12-08)
+- **Last commit**: 2026-12-08
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 366 · **Forks**: 18 · **Open issues**: 31 · **Contributors**: 9
+- **Stars**: 368 · **Forks**: 18 · **Open issues**: 31 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 112 · **Open PRs**: 0 · **Closed issues**: 23 · **Open issues**: 8 · **Commits**: 122
+- **Releases**: 32 · **Merged PRs**: 114 · **Open PRs**: 0 · **Closed issues**: 23 · **Open issues**: 8 · **Commits**: 124
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 7 | 0 | 0 | 0 | 7 |
-| last60d | 2026-10-09 | 1 | 7 | 0 | 0 | 0 | 7 |
-| 90d | 2026-09-09 | 2 | 12 | 0 | 0 | 0 | 12 |
-| last180d | 2026-06-11 | 4 | 33 | 0 | 1 | 1 | 33 |
-| 360d | 2025-12-13 | 15 | 73 | 0 | 6 | 5 | 74 |
-| last720d | 2024-12-18 | 30 | 112 | 0 | 23 | 8 | 122 |
+| 30d | 2026-11-09 | 3 | 9 | 0 | 0 | 0 | 9 |
+| last60d | 2026-10-10 | 3 | 9 | 0 | 0 | 0 | 9 |
+| 90d | 2026-09-10 | 4 | 14 | 0 | 0 | 0 | 14 |
+| last180d | 2026-06-12 | 6 | 35 | 0 | 1 | 1 | 35 |
+| 360d | 2025-12-14 | 17 | 75 | 0 | 6 | 5 | 76 |
+| last720d | 2024-12-19 | 32 | 114 | 0 | 23 | 8 | 124 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [framework-tool-tui-v0.9.0-x86_64-pc-windows-msvc.zip](https://github.com/grouzen/framework-tool-tui/releases/download/v0.9.0/framework-tool-tui-v0.9.0-x86_64-pc-windows-msvc.zip) | 672.2 KiB | `native/win/x64` |
-| [framework-tool-tui-v0.9.0-x86_64-unknown-freebsd.tar.gz](https://github.com/grouzen/framework-tool-tui/releases/download/v0.9.0/framework-tool-tui-v0.9.0-x86_64-unknown-freebsd.tar.gz) | 1.1 MiB | `native/linux/x64` |
-| [framework-tool-tui-v0.9.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/grouzen/framework-tool-tui/releases/download/v0.9.0/framework-tool-tui-v0.9.0-x86_64-unknown-linux-gnu.tar.gz) | 1.1 MiB | `native/linux/x64/glibc` |
+| [framework-tool-tui-v0.10.1-x86_64-pc-windows-msvc.zip](https://github.com/grouzen/framework-tool-tui/releases/download/v0.10.1/framework-tool-tui-v0.10.1-x86_64-pc-windows-msvc.zip) | 672.1 KiB | `native/win/x64` |
+| [framework-tool-tui-v0.10.1-x86_64-unknown-freebsd.tar.gz](https://github.com/grouzen/framework-tool-tui/releases/download/v0.10.1/framework-tool-tui-v0.10.1-x86_64-unknown-freebsd.tar.gz) | 1.1 MiB | `native/linux/x64` |
+| [framework-tool-tui-v0.10.1-x86_64-unknown-linux-gnu.tar.gz](https://github.com/grouzen/framework-tool-tui/releases/download/v0.10.1/framework-tool-tui-v0.10.1-x86_64-unknown-linux-gnu.tar.gz) | 1.1 MiB | `native/linux/x64/glibc` |
+
+## Distribution status
+
+Reported by **24** distros on [repology.org](https://repology.org/project/framework-tool-tui). **2** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.10.1` | ✅ latest |
+| Nix unstable | `0.8.6` | ⚠️ outdated |
+| Alpine edge | `0.7.6` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -69,4 +79,4 @@ Install metadata for framework-tool-tui lives in the [x-cmd/install](https://git
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:48:28Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:17:20Z._
