@@ -14,11 +14,11 @@ x install framework-tool-tui
 
 ## 代码洞察
 
-合计: **5,054** 行代码（覆盖前 5 种语言、共 **33** 个文件）。
+合计: **5,103** 行代码（覆盖前 5 种语言、共 **33** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 5,006 | 82 | 714 | 27 |
+| Rust | 5,055 | 82 | 721 | 27 |
 | Toml | 48 | 0 | 7 | 2 |
 | Markdown | 0 | 334 | 115 | 4 |
 
@@ -30,27 +30,27 @@ x install framework-tool-tui
 ## 发布
 
 - **最新版本**: `v0.10.1` (2026-12-08)
-- **最近提交**: 2026-12-08
+- **最近提交**: 2026-12-09
 - **Release 含资产**: 3 个
 
 ## 流行度
 
-- **Star**: 368 · **Fork**: 18 · **开放 issue**: 31 · **贡献者**: 9
+- **Star**: 365 · **Fork**: 17 · **开放 issue**: 31 · **贡献者**: 9
 
 ## 累计统计
 
-- **发布数**: 32 · **已合并 PR**: 114 · **开放 PR**: 0 · **已关闭 issue**: 23 · **开放 issue**: 8 · **提交数**: 124
+- **发布数**: 32 · **已合并 PR**: 115 · **开放 PR**: 0 · **已关闭 issue**: 23 · **开放 issue**: 8 · **提交数**: 125
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 3 | 9 | 0 | 0 | 0 | 9 |
-| last60d | 2026-10-10 | 3 | 9 | 0 | 0 | 0 | 9 |
-| 90d | 2026-09-10 | 4 | 14 | 0 | 0 | 0 | 14 |
-| last180d | 2026-06-12 | 6 | 35 | 0 | 1 | 1 | 35 |
-| 360d | 2025-12-14 | 17 | 75 | 0 | 6 | 5 | 76 |
-| last720d | 2024-12-19 | 32 | 114 | 0 | 23 | 8 | 124 |
+| 30d | 2026-11-10 | 3 | 10 | 0 | 0 | 0 | 10 |
+| last60d | 2026-10-11 | 3 | 10 | 0 | 0 | 0 | 10 |
+| 90d | 2026-09-11 | 4 | 15 | 0 | 0 | 0 | 15 |
+| last180d | 2026-06-13 | 6 | 36 | 0 | 1 | 1 | 36 |
+| 360d | 2025-12-15 | 17 | 76 | 0 | 6 | 5 | 77 |
+| last720d | 2024-12-20 | 32 | 115 | 0 | 23 | 8 | 125 |
 
 ## Release 资产
 
@@ -59,16 +59,6 @@ x install framework-tool-tui
 | [framework-tool-tui-v0.10.1-x86_64-pc-windows-msvc.zip](https://github.com/grouzen/framework-tool-tui/releases/download/v0.10.1/framework-tool-tui-v0.10.1-x86_64-pc-windows-msvc.zip) | 672.1 KiB | `native/win/x64` |
 | [framework-tool-tui-v0.10.1-x86_64-unknown-freebsd.tar.gz](https://github.com/grouzen/framework-tool-tui/releases/download/v0.10.1/framework-tool-tui-v0.10.1-x86_64-unknown-freebsd.tar.gz) | 1.1 MiB | `native/linux/x64` |
 | [framework-tool-tui-v0.10.1-x86_64-unknown-linux-gnu.tar.gz](https://github.com/grouzen/framework-tool-tui/releases/download/v0.10.1/framework-tool-tui-v0.10.1-x86_64-unknown-linux-gnu.tar.gz) | 1.1 MiB | `native/linux/x64/glibc` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/framework-tool-tui) 上共有 **24** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**13** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `0.10.1` | ✅ latest |
-| Nix unstable | `0.8.6` | ⚠️ outdated |
-| Alpine edge | `0.7.6` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -79,4 +69,4 @@ framework-tool-tui 的安装元数据由 [x-cmd/install](https://github.com/x-cm
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T11:17:21Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T14:27:34Z._
