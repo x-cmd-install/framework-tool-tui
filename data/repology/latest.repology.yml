@@ -42,7 +42,7 @@
   binname: framework-tool-tui
   visiblename: sysutils/framework-tool-tui
   version: 0.8.6
-  origversion: null
+  origversion: 0.8.6_1
   status: outdated
   summary: TUI for Framework Computer System Utility
   maintainers:
@@ -52,22 +52,83 @@
 - repo: gentoo
   srcname: app-laptop/framework-tool-tui
   visiblename: app-laptop/framework-tool-tui
-  version: 0.8.3
+  version: 0.10.1
+  origversion: null
+  status: newest
+  summary: TUI for controlling and monitoring Framework Computers hardware built in Rust
+  maintainers:
+    - chutzpah@gentoo.org
+  licenses:
+    - MIT
+    - Apache-2.0
+    - BSD
+    - MPL-2.0
+    - Unicode-3.0
+    - Unicode-DFS-2016
+    - WTFPL-2
+    - ZLIB
+  categories:
+    - app-laptop
+- repo: gentoo
+  srcname: app-laptop/framework-tool-tui
+  visiblename: app-laptop/framework-tool-tui
+  version: 0.8.6
   origversion: null
   status: legacy
   summary: TUI for controlling and monitoring Framework Computers hardware built in Rust
   maintainers:
     - chutzpah@gentoo.org
   licenses:
-    - MIT BSD MIT MPL-2.0 Unicode-3.0 ZLIB || ( Apache-2.0 Boost-1.0 ) MIT
+    - MIT
+    - Apache-2.0
+    - BSD
+    - MPL-2.0
+    - Unicode-3.0
+    - Unicode-DFS-2016
+    - WTFPL-2
+    - ZLIB
   categories:
     - app-laptop
-- repo: gentoo
+- repo: homebrew
+  srcname: framework-tool-tui
+  visiblename: framework-tool-tui
+  version: 0.10.1
+  origversion: null
+  status: newest
+  summary: TUI for controlling and monitoring Framework Computers hardware
+- repo: homebrew
+  srcname: framework-tool-tui
+  visiblename: framework-tool-tui
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: TUI for controlling and monitoring Framework Computers hardware
+- repo: liguros_develop
   srcname: app-laptop/framework-tool-tui
   visiblename: app-laptop/framework-tool-tui
-  version: 0.8.5
+  version: 0.8.6
   origversion: null
   status: legacy
+  summary: TUI for controlling and monitoring Framework Computers hardware built in Rust
+  maintainers:
+    - chutzpah@gentoo.org
+  licenses:
+    - MIT
+    - Apache-2.0
+    - BSD
+    - MPL-2.0
+    - Unicode-3.0
+    - Unicode-DFS-2016
+    - WTFPL-2
+    - ZLIB
+  categories:
+    - app-laptop
+- repo: liguros_develop
+  srcname: app-laptop/framework-tool-tui
+  visiblename: app-laptop/framework-tool-tui
+  version: 0.10.1
+  origversion: null
+  status: newest
   summary: TUI for controlling and monitoring Framework Computers hardware built in Rust
   maintainers:
     - chutzpah@gentoo.org
@@ -94,159 +155,6 @@
     - augustin.trancart@gmail.com
   licenses:
     - MIT
-- repo: gentoo
-  srcname: app-laptop/framework-tool-tui
-  visiblename: app-laptop/framework-tool-tui
-  version: 0.8.6
-  origversion: null
-  status: outdated
-  summary: TUI for controlling and monitoring Framework Computers hardware built in Rust
-  maintainers:
-    - chutzpah@gentoo.org
-  licenses:
-    - MIT
-    - Apache-2.0
-    - BSD
-    - MPL-2.0
-    - Unicode-3.0
-    - Unicode-DFS-2016
-    - WTFPL-2
-    - ZLIB
-  categories:
-    - app-laptop
-- repo: gentoo
-  srcname: app-laptop/framework-tool-tui
-  visiblename: app-laptop/framework-tool-tui
-  version: 0.8.4
-  origversion: null
-  status: legacy
-  summary: TUI for controlling and monitoring Framework Computers hardware built in Rust
-  maintainers:
-    - chutzpah@gentoo.org
-  licenses:
-    - MIT
-    - Apache-2.0
-    - BSD
-    - MPL-2.0
-    - Unicode-3.0
-    - Unicode-DFS-2016
-    - WTFPL-2
-    - ZLIB
-  categories:
-    - app-laptop
-- repo: gentoo
-  srcname: app-laptop/framework-tool-tui
-  visiblename: app-laptop/framework-tool-tui
-  version: 0.8.0
-  origversion: null
-  status: legacy
-  summary: TUI for controlling and monitoring Framework Computers hardware built in Rust
-  maintainers:
-    - chutzpah@gentoo.org
-  licenses:
-    - MIT BSD-2 BSD MIT MPL-2.0 Unicode-3.0 ZLIB || ( Apache-2.0 Boost-1.0 ) MIT
-  categories:
-    - app-laptop
-- repo: homebrew
-  srcname: framework-tool-tui
-  visiblename: framework-tool-tui
-  version: 0.10.1
-  origversion: null
-  status: newest
-  summary: TUI for controlling and monitoring Framework Computers hardware
-- repo: homebrew
-  srcname: framework-tool-tui
-  visiblename: framework-tool-tui
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: TUI for controlling and monitoring Framework Computers hardware
-- repo: liguros_develop
-  srcname: app-laptop/framework-tool-tui
-  visiblename: app-laptop/framework-tool-tui
-  version: 0.8.4
-  origversion: null
-  status: legacy
-  summary: TUI for controlling and monitoring Framework Computers hardware built in Rust
-  maintainers:
-    - chutzpah@gentoo.org
-  licenses:
-    - MIT
-    - Apache-2.0
-    - BSD
-    - MPL-2.0
-    - Unicode-3.0
-    - Unicode-DFS-2016
-    - WTFPL-2
-    - ZLIB
-  categories:
-    - app-laptop
-- repo: liguros_develop
-  srcname: app-laptop/framework-tool-tui
-  visiblename: app-laptop/framework-tool-tui
-  version: 0.8.6
-  origversion: null
-  status: outdated
-  summary: TUI for controlling and monitoring Framework Computers hardware built in Rust
-  maintainers:
-    - chutzpah@gentoo.org
-  licenses:
-    - MIT
-    - Apache-2.0
-    - BSD
-    - MPL-2.0
-    - Unicode-3.0
-    - Unicode-DFS-2016
-    - WTFPL-2
-    - ZLIB
-  categories:
-    - app-laptop
-- repo: liguros_develop
-  srcname: app-laptop/framework-tool-tui
-  visiblename: app-laptop/framework-tool-tui
-  version: 0.8.0
-  origversion: null
-  status: legacy
-  summary: TUI for controlling and monitoring Framework Computers hardware built in Rust
-  maintainers:
-    - chutzpah@gentoo.org
-  licenses:
-    - MIT BSD-2 BSD MIT MPL-2.0 Unicode-3.0 ZLIB || ( Apache-2.0 Boost-1.0 ) MIT
-  categories:
-    - app-laptop
-- repo: liguros_develop
-  srcname: app-laptop/framework-tool-tui
-  visiblename: app-laptop/framework-tool-tui
-  version: 0.8.3
-  origversion: null
-  status: legacy
-  summary: TUI for controlling and monitoring Framework Computers hardware built in Rust
-  maintainers:
-    - chutzpah@gentoo.org
-  licenses:
-    - MIT BSD MIT MPL-2.0 Unicode-3.0 ZLIB || ( Apache-2.0 Boost-1.0 ) MIT
-  categories:
-    - app-laptop
-- repo: liguros_develop
-  srcname: app-laptop/framework-tool-tui
-  visiblename: app-laptop/framework-tool-tui
-  version: 0.8.5
-  origversion: null
-  status: legacy
-  summary: TUI for controlling and monitoring Framework Computers hardware built in Rust
-  maintainers:
-    - chutzpah@gentoo.org
-  licenses:
-    - MIT
-    - Apache-2.0
-    - BSD
-    - MPL-2.0
-    - Unicode-3.0
-    - Unicode-DFS-2016
-    - WTFPL-2
-    - ZLIB
-  categories:
-    - app-laptop
 - repo: nix_stable_26_05
   srcname: framework-tool-tui
   visiblename: framework-tool-tui
@@ -274,7 +182,7 @@
 - repo: nix_unstable
   srcname: framework-tool-tui
   visiblename: framework-tool-tui
-  version: 0.8.6
+  version: 0.9.0
   origversion: null
   status: outdated
   summary: TUI for controlling and monitoring Framework Computers hardware
