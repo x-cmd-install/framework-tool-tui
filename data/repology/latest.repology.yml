@@ -41,9 +41,9 @@
   srcname: sysutils/framework-tool-tui
   binname: framework-tool-tui
   visiblename: sysutils/framework-tool-tui
-  version: 0.8.6
-  origversion: 0.8.6_1
-  status: outdated
+  version: 0.10.1
+  origversion: null
+  status: newest
   summary: TUI for Framework Computer System Utility
   maintainers:
     - lme@freebsd.org
