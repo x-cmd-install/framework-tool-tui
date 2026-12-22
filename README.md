@@ -45,12 +45,12 @@ Total: **5,103** lines of code across **33** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 3 | 10 | 1 | 0 | 0 | 10 |
-| last60d | 2026-10-22 | 3 | 10 | 1 | 0 | 0 | 10 |
-| 90d | 2026-09-22 | 4 | 12 | 1 | 0 | 0 | 11 |
-| last180d | 2026-06-24 | 6 | 36 | 1 | 1 | 1 | 27 |
-| 360d | 2025-12-26 | 16 | 65 | 1 | 5 | 5 | 62 |
-| last720d | 2024-12-31 | 32 | 115 | 1 | 23 | 8 | 125 |
+| 30d | 2026-11-22 | 3 | 10 | 1 | 0 | 0 | 10 |
+| last60d | 2026-10-23 | 3 | 10 | 1 | 0 | 0 | 10 |
+| 90d | 2026-09-23 | 4 | 12 | 1 | 0 | 0 | 11 |
+| last180d | 2026-06-25 | 6 | 36 | 1 | 1 | 1 | 27 |
+| 360d | 2025-12-27 | 15 | 63 | 1 | 4 | 4 | 62 |
+| last720d | 2025-01-01 | 32 | 115 | 1 | 23 | 8 | 125 |
 
 ## Release assets
 
@@ -62,7 +62,7 @@ Total: **5,103** lines of code across **33** files in the top 5 languages.
 
 ## Distribution status
 
-Reported by **18** distros on [repology.org](https://repology.org/project/framework-tool-tui). **4** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
+Reported by **18** distros on [repology.org](https://repology.org/project/framework-tool-tui). **5** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -79,4 +79,4 @@ Install metadata for framework-tool-tui lives in the [x-cmd/install](https://git
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:30:07Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:44:53Z._
