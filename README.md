@@ -45,12 +45,12 @@ Total: **5,103** lines of code across **33** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 3 | 10 | 1 | 0 | 0 | 10 |
-| last60d | 2026-10-24 | 3 | 10 | 1 | 0 | 0 | 10 |
-| 90d | 2026-09-24 | 4 | 12 | 1 | 0 | 0 | 11 |
-| last180d | 2026-06-26 | 6 | 36 | 1 | 1 | 1 | 27 |
-| 360d | 2025-12-28 | 14 | 63 | 1 | 4 | 3 | 62 |
-| last720d | 2025-01-02 | 32 | 115 | 1 | 23 | 8 | 125 |
+| 30d | 2026-11-24 | 3 | 10 | 1 | 0 | 0 | 10 |
+| last60d | 2026-10-25 | 3 | 10 | 1 | 0 | 0 | 10 |
+| 90d | 2026-09-25 | 4 | 12 | 1 | 0 | 0 | 11 |
+| last180d | 2026-06-27 | 6 | 36 | 1 | 1 | 1 | 27 |
+| 360d | 2025-12-29 | 14 | 61 | 1 | 4 | 3 | 62 |
+| last720d | 2025-01-03 | 32 | 115 | 1 | 23 | 8 | 125 |
 
 ## Release assets
 
@@ -69,4 +69,4 @@ Install metadata for framework-tool-tui lives in the [x-cmd/install](https://git
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:55:59Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:58:26Z._
