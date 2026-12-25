@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 688258,
       "digest": "sha256:ada71f09fd390b71f2210fdf78f56812ef78f57c91eb194cc98e7e7f09052ad8",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-08T21:35:21Z",
       "updated_at": "2026-12-08T21:35:22Z",
       "browser_download_url": "https://github.com/grouzen/framework-tool-tui/releases/download/v0.10.1/framework-tool-tui-v0.10.1-x86_64-pc-windows-msvc.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1123257,
       "digest": "sha256:9e345484c6970ad755bb415e5eb4c6185d313a18dd6ec4a34b7deaf89700e008",
-      "download_count": 28,
+      "download_count": 29,
       "created_at": "2026-12-08T22:21:52Z",
       "updated_at": "2026-12-08T22:21:53Z",
       "browser_download_url": "https://github.com/grouzen/framework-tool-tui/releases/download/v0.10.1/framework-tool-tui-v0.10.1-x86_64-unknown-linux-gnu.tar.gz"
