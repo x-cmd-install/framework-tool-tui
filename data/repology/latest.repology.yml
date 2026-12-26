@@ -1,3 +1,16 @@
+- repo: vaur
+  srcname: framework-tool-tui
+  binname: framework-tool-tui
+  visiblename: framework-tool-tui
+  version: 0.10.1
+  origversion: 0.10.1-1
+  status: newest
+  summary: TUI for controlling and monitoring Framework Computers hardware built in Rust
+  maintainers:
+    - integral@aur
+    - lilac@aur
+  licenses:
+    - MIT
 - repo: alpine_edge
   subrepo: testing
   srcname: framework-tool-tui
@@ -182,9 +195,9 @@
 - repo: nix_unstable
   srcname: framework-tool-tui
   visiblename: framework-tool-tui
-  version: 0.9.0
+  version: 0.10.1
   origversion: null
-  status: outdated
+  status: newest
   summary: TUI for controlling and monitoring Framework Computers hardware
   maintainers:
     - prasol258@gmail.com
